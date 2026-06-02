@@ -9,6 +9,7 @@ public class water_park_rides_prob {
             for (int i = 0; i < n; i++) {
                 minLandEnd = Math.min(minLandEnd, landStartTime[i] + landDuration[i]);
             }
+        //.....
 
             int minWaterEnd = Integer.MAX_VALUE;
             for (int j = 0; j < m; j++) {
